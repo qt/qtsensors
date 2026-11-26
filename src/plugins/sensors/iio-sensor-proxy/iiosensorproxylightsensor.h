@@ -34,6 +34,8 @@ protected:
     void updateProperties(const QVariantMap &changedProperties) override;
 
 private:
+    static QString dbusPath();
+
     void updateLightLevel(double lux);
 
     QLightReading m_reading;

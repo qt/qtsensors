@@ -14,7 +14,10 @@ using namespace QtSensorsPrivate;
 
 char const * const IIOSensorProxyProximitySensor::id("iio-sensor-proxy.proximitysensor");
 
-static inline QString dbusPath() { return QStringLiteral("/net/hadess/SensorProxy"); }
+QString IIOSensorProxyProximitySensor::dbusPath()
+{
+    return QStringLiteral("/net/hadess/SensorProxy");
+}
 
 IIOSensorProxyProximitySensor::IIOSensorProxyProximitySensor(QSensor *sensor)
     : IIOSensorProxySensorBase(dbusPath(), NetHadessSensorProxyInterface::staticInterfaceName(), sensor)

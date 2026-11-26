@@ -34,6 +34,8 @@ protected:
     void updateProperties(const QVariantMap &changedProperties) override;
 
 private:
+    static QString dbusPath();
+
     void updateAzimuth(double azimuth);
 
     QCompassReading m_reading;

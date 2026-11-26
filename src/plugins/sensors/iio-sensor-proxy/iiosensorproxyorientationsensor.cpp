@@ -14,7 +14,10 @@ using namespace QtSensorsPrivate;
 
 char const * const IIOSensorProxyOrientationSensor::id("iio-sensor-proxy.orientationsensor");
 
-static inline QString dbusPath() { return QStringLiteral("/net/hadess/SensorProxy"); }
+QString IIOSensorProxyOrientationSensor::dbusPath()
+{
+    return QStringLiteral("/net/hadess/SensorProxy");
+}
 
 IIOSensorProxyOrientationSensor::IIOSensorProxyOrientationSensor(QSensor *sensor)
     : IIOSensorProxySensorBase(dbusPath(), NetHadessSensorProxyInterface::staticInterfaceName(), sensor)
